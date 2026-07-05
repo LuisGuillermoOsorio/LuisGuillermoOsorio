@@ -11,7 +11,7 @@
 
 ## 🚀 Sobre mí
 
-Soy **Analista de Mesa de Ayuda TI** con más de **3 años** de experiencia brindando soporte técnico, administrando infraestructura Microsoft y automatizando procesos.
+Soy **Auxiliar de Mesa de Ayuda ** con más de **3 años** de experiencia brindando soporte técnico, administrando infraestructura Microsoft y automatizando procesos.
 
 🎓 Actualmente curso **7° semestre** de Ingeniería en Informática en la **Universidad Santo Tomás**.
 
